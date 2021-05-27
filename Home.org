@@ -1,4 +1,8 @@
 # BIENVENIDO
 EATSIDI donde comer es un placer. EATSIDI & GO es un programa que te permite pedir comida a domicilio de tus restaurantes favoritos usando los filtros de búsqueda mas adecuados para tu gusto ya sea por cercanía, valoración o tipo de comida
+
 # **DIAGRAMA DE FLUJO**
-https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo1.png
+
+
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo1.png]]
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo2.png]]
