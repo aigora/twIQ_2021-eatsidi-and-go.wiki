@@ -7,6 +7,20 @@ EATSIDI donde comer es un placer. EATSIDI & GO es un programa que te permite ped
 
 3 Funcionalidad  
 
+
+* DIAGRAMA DE FLUJO
+
+
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo1.png]]
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo2.png]]
+
+* MENÚ PRINCIPAL
+Nada más abrir la aplicación, aparecerá el siguiente diseño con el nombre logrado gracias a la función `banner();` junto con las primeras 3 opciones que da el menú, previamente mostradas en el diagrama de flujo (1. Registro, 2. Inicio de sesión, 3. Salir del programa). Esto se logró gracias a un comando anterior `struct Persona`.
+
+
+
+
+* FUNCIONALIDAD
 Después de seleccionar en el menú nuestros datos personales como nuestro nombre, apellidos, teléfono y correo electrónico para poder comenzar a realizar nuestro pedido, el programa nos pregunta como deseamos encontrar nuestro restaurante. 
 
 [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/comodeseaencontrar.png]]
@@ -44,8 +58,3 @@ Una vez elegido el plato y realizado el pago, el programa muestra el banner, emi
 [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/mensajefinal.png]]
 
 
-* DIAGRAMA DE FLUJO
-
-
-[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo1.png]]
-[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo2.png]]
