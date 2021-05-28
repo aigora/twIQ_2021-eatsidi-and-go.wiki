@@ -3,7 +3,7 @@ EATSIDI donde comer es un placer. EATSIDI & GO es un programa que te permite ped
 * INDICE
 1 Diagrama de flujo 
  
-2 Menù principal  
+2 Menú principal  
 
 3 Funcionalidad  
 
