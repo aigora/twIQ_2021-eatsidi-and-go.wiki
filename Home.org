@@ -27,7 +27,7 @@ Al elegir Iniciar sesión, solo nos pedirá para acceder el e-mail y la contrase
 
 [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/INICIO_SESION.PNG]]
 
-Después de acceder, llega el momento de elegir el restaurante. Para ello se diseñó una pequeña interfaz donde se encuentran las 4 maneras por las cuales podemos seleccionar que plato de que restaurante se desea. Las 4 opciones fueron implementadas con ``if (busqueda==1)``y dentro de cada una habra categorías distintas sobre las que elegir. Las opciones son las siguientes:
+Después de acceder, llega el momento de elegir el restaurante. Para ello se diseñó una pequeña interfaz donde se encuentran las 4 maneras por las cuales podemos seleccionar que plato de que restaurante se desea. Las 4 opciones fueron implementadas con un comando `if` de la variable `int busqueda` y dentro de cada una habra categorías distintas sobre las que elegir. Las opciones son las siguientes:
 
 [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/ELECCION_RESTAURANTE.PNG]]
 
