@@ -15,10 +15,21 @@ EATSIDI donde comer es un placer. EATSIDI & GO es un programa que te permite ped
 [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/flujo2.png]]
 
 * MENÚ PRINCIPAL
-Nada más abrir la aplicación, aparecerá el siguiente diseño con el nombre logrado gracias a la función `banner();` junto con las primeras 3 opciones que da el menú, previamente mostradas en el diagrama de flujo (1. Registro, 2. Inicio de sesión, 3. Salir del programa). Esto se logró gracias a un comando anterior `struct Persona`
+Nada más abrir la aplicación, aparecerá el siguiente diseño con el nombre logrado gracias a la función banner(); junto con las primeras 3 opciones que da el menú, previamente mostradas en el diagrama de flujo (1. Registro, 2. Inicio de sesión, 3. Salir del programa). Esto se logró gracias a un comando anterior struct Persona.
 
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/BANNER.PNG]]
 
+Si escogemos la opción de registrarnos, para nuevos usuarios, el programa nos solicitará una serie de datos que tendremos que rellenar, siendo estos Nombre, Apellido, Dirección, Teléfono, E-mail y Contraseña, como se apreciará a continuación con un registro de ejemplo. Para el email, se solicita mediante un `if (arroba == 1 && punto == 1)` esas condiciones para ser válido. La dirección quedará guardada para el reparto, y el número de teléfono será necesario en caso de cualquier consulta.
 
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/REGISTRO.PNG]]
+
+Al elegir Iniciar sesión, solo nos pedirá para acceder el e-mail y la contraseña, suponiendo que el resto de datos ya se han otorgado.
+
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/INICIO_SESION.PNG]]
+
+Después de acceder, llega el momento de elegir el restaurante. Para ello se diseñó una pequeña interfaz donde se encuentran las 4 maneras por las cuales podemos seleccionar que plato de que restaurante se desea. Las 4 opciones fueron implementadas con ``if (busqueda==1)``y dentro de cada una habra categorías distintas sobre las que elegir. Las opciones son las siguientes:
+
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/ELECCION_RESTAURANTE.PNG]]
 
 * FUNCIONALIDAD
 Después de seleccionar en el menú nuestros datos personales como nuestro nombre, apellidos, teléfono y correo electrónico para poder comenzar a realizar nuestro pedido, el programa nos pregunta cómo deseamos encontrar nuestro restaurante. 
