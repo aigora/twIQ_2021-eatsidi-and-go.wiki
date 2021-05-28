@@ -8,14 +8,25 @@ EATSIDI donde comer es un placer. EATSIDI & GO es un programa que te permite ped
 3 Funcionalidad  
 
 Después de seleccionar en el menú nuestros datos personales como nuestro nombre, apellidos, teléfono y correo electrónico para poder comenzar a realizar nuestro pedido, el programa nos pregunta como deseamos encontrar nuestro restaurante. 
+
 [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/comodeseaencontrar.png]]
 
 Mediante un if podemos ir seleccionando las diferentes opciones:
 Para cada opción se abre un fichero txt con los restaurantes almacenados para cada caso. 
 Si introducimos el número “1”, buscamos nuestro restaurante por tipo de comida, si introducimos el número “2”, buscamos por distancia. En el caso de seleccionar el número “3” por valoración. En el número “4”, podemos seleccionar nuestro programa por su precio. En cambio, si tecleamos el número “5”, cancelamos la operación y salimos del programa.
-Si seleccionamos el número 2; distancia, el programa nos ofrece tres rangos de distancia, 10 km, 25km y 35 km. Cada uno con sus respectivos ficheros txt en los que nos muestra los restaurantes de cada rango.
-En el número 3, elegimos nuestro restaurante por la valoración de sus usuarios; 3 estrellas, 4 estrellas y 5 estrellas. Y finalmente en el caso número 4, precio, el programa nos ofrece tres tipos de precio en función del restaurante; precio bajo, gama media y precio alto. 
+Si seleccionamos el número 2; distancia, el programa nos ofrece tres rangos de distancia, 10 km, 25km y 35 km. 
+
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/distancia.png]]
+
+Cada uno con sus respectivos ficheros txt en los que nos muestra los restaurantes de cada rango.
+En el número 3, elegimos nuestro restaurante por la valoración de sus usuarios; 3 estrellas, 4 estrellas y 5 estrellas. 
+
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/valoracion.png]]
+
+Y finalmente en el caso número 4, precio, el programa nos ofrece tres tipos de precio en función del restaurante; precio bajo, gama media y precio alto. 
  
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/precio.png]]
+
 [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/tipodecomida.png]]
 
 Elegimos el número 1, y un printf nos muestra las diferentes opciones con su número correspondiente para poder seleccionar la opción deseada. El número 1 para comida italiana, 2 para comida oriental, 3 para comida mexicana, 4 para comida rápida y 5 para salir del programa. 
