@@ -32,7 +32,8 @@ Y finalmente en el caso número 4, precio, el programa nos ofrece tres tipos de 
 Elegimos el número 1, y un printf nos muestra las diferentes opciones con su número correspondiente para poder seleccionar la opción deseada. El número 1 para comida italiana, 2 para comida oriental, 3 para comida mexicana, 4 para comida rápida y 5 para salir del programa. 
 
 Al seleccionar el tipo de comida, se abre un fichero txt con los restaurantes disponibles de cada tipo. Una vez elegido el restaurante, el programa nos ofrece el menú con los platos para pedir. 
-Por ejemplo, seleccionamos el número 4, comida rápida: [[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/4comidarapida.png]]
+Por ejemplo, seleccionamos el número 4, comida rápida: 
+[[https://github.com/aigora/twIQ_2021-eatsidi-and-go/blob/master/4comidarapida.png]]
 
 Como podemos observar, se abre un fichero con los restaurantes de dicha categoría. Si seleccionamos en número 1, "Burguer King" el programa nos muestra sus platos
 
