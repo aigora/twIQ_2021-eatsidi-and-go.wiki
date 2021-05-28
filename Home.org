@@ -6,6 +6,7 @@ EATSIDI donde comer es un placer. EATSIDI & GO es un programa que te permite ped
 2 Menú principal  
 
 3 Funcionalidad  
+
 Después de seleccionar en el menú nuestros datos personales como nuestro nombre, apellidos, teléfono y correo electrónico para poder comenzar a realizar nuestro pedido, el programa nos pregunta como deseamos encontrar nuestro restaurante. 
 [[C:\Users\34630\Desktop\Informática20-21\twIQ_2021-eatsidi-and-go\comodeseaencontrar.png]]
 Mediante un if podemos ir seleccionando las diferentes opciones:
